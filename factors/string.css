@@ -1,0 +1,80 @@
+/**
+ * This file was generated automatically by Supernova.io and should not be changed manually.
+ * To modify the format or content of this file, please contact your design system team. 
+ */
+
+.theme-factors {
+  /* font family for display fonts */
+  --sc-string-brand-font-family-display: "Inter";
+  /* font family for content fonts */
+  --sc-string-brand-font-family-content: "Inter";
+  --sc-string-brand-font-family-code: "Geist Mono";
+  /* heaviest weight for fonts */
+  --sc-string-brand-font-weight-black: "Black";
+  /* bold weight for fonts */
+  --sc-string-brand-font-weight-bold: "Bold";
+  /* semibold weight for fonts */
+  --sc-string-brand-font-weight-semi-bold: "600";
+  /* default weight for fonts */
+  --sc-string-brand-font-weight-default: "400";
+  /* font weight for display 01 */
+  --sc-string-typescale-font-weight-display-1: var(--sc-string-brand-font-weight-black);
+  /* font weight for display 02 */
+  --sc-string-typescale-font-weight-display-2: var(--sc-string-brand-font-weight-bold);
+  /* font weight for headline 01 */
+  --sc-string-typescale-font-weight-headline-1: var(--sc-string-brand-font-weight-black);
+  /* font weight for headline 02 */
+  --sc-string-typescale-font-weight-headline-2: var(--sc-string-brand-font-weight-bold);
+  /* font weight for headline 03 */
+  --sc-string-typescale-font-weight-headline-3: var(--sc-string-brand-font-weight-bold);
+  /* font weight for headline 04 */
+  --sc-string-typescale-font-weight-headline-4: var(--sc-string-brand-font-weight-bold);
+  /* font weight for headline 05 */
+  --sc-string-typescale-font-weight-headline-5: var(--sc-string-brand-font-weight-bold);
+  /* font weight for single line  labels */
+  --sc-string-typescale-font-weight-label-short: var(--sc-string-brand-font-weight-semi-bold);
+  /* font weight for multi line labels */
+  --sc-string-typescale-font-weight-label-long: var(--sc-string-brand-font-weight-bold);
+  /* font weight for single line paragraph texts */
+  --sc-string-typescale-font-weight-body-short: var(--sc-string-brand-font-weight-default);
+  /* font weight for multi line paragraph texts */
+  --sc-string-typescale-font-weight-body-long: var(--sc-string-brand-font-weight-default);
+  /* font weight for small paragraph texts */
+  --sc-string-typescale-font-weight-body-small: var(--sc-string-brand-font-weight-default);
+  /* font weight for hyperlinks */
+  --sc-string-typescale-font-weight-hyperlink-default: var(--sc-string-brand-font-weight-default);
+  /* font weight for hyperlinks in hover state */
+  --sc-string-typescale-font-weight-hyperlink-hover: var(--sc-string-brand-font-weight-default);
+  /* fontfamily for display 01 */
+  --sc-string-typescale-font-family-display-1: var(--sc-string-brand-font-family-display);
+  /* fontfamily for display 02 */
+  --sc-string-typescale-font-family-display-2: var(--sc-string-brand-font-family-display);
+  /* fontfamily for headline 01 */
+  --sc-string-typescale-font-family-headline-1: var(--sc-string-brand-font-family-content);
+  /* fontfamily for headline 02 */
+  --sc-string-typescale-font-family-headline-2: var(--sc-string-brand-font-family-content);
+  /* fontfamily for headline 03 */
+  --sc-string-typescale-font-family-headline-3: var(--sc-string-brand-font-family-content);
+  /* fontfamily for headline 04 */
+  --sc-string-typescale-font-family-headline-4: var(--sc-string-brand-font-family-content);
+  /* fontfamily for headline 05 */
+  --sc-string-typescale-font-family-headline-5: var(--sc-string-brand-font-family-content);
+  /* fontfamily for single line labels */
+  --sc-string-typescale-font-family-label-short: var(--sc-string-brand-font-family-content);
+  /* fontfamily for multi line labels */
+  --sc-string-typescale-font-family-label-long: var(--sc-string-brand-font-family-content);
+  /* fontfamily for single line paragraph texts */
+  --sc-string-typescale-font-family-body-short: var(--sc-string-brand-font-family-content);
+  /* fontfamily for multi line paragraph texts */
+  --sc-string-typescale-font-family-body-long: var(--sc-string-brand-font-family-content);
+  /* fontfamily for small paragraph texts */
+  --sc-string-typescale-font-family-body-small: var(--sc-string-brand-font-family-content);
+  /* fontfamily for hyperlinks */
+  --sc-string-typescale-font-family-hyperlink-default: var(--sc-string-brand-font-family-content);
+  /* fontfamily for hyperlinks in hover state */
+  --sc-string-typescale-font-family-hyperlink-hover: var(--sc-string-brand-font-family-content);
+  /* font family for code representation */
+  --sc-string-typescale-font-family-code-small: var(--sc-string-brand-font-family-code);
+  /* font weight for small code representation */
+  --sc-string-typescale-font-weight-code-small: var(--sc-string-brand-font-weight-default);
+}

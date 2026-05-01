@@ -1,0 +1,37 @@
+/**
+ * This file was generated automatically by Supernova.io and should not be changed manually.
+ * To modify the format or content of this file, please contact your design system team. 
+ */
+
+.theme-brand-a {
+  /* display font for highest possible emphasis */
+  --sc-typography-alias-font-display-1: 900 100px/112px "Inter";
+  /* display font for high emphasis headlines */
+  --sc-typography-alias-font-display-2: 700 80px/92px "Inter";
+  /* headline level 01 */
+  --sc-typography-alias-font-headline-1: 900 32px/40px "Inter";
+  /* headline level 02 */
+  --sc-typography-alias-font-headline-2: 700 24px/40px "Inter";
+  /* headline level 03 */
+  --sc-typography-alias-font-headline-3: 700 20px/26px "Inter";
+  /* headlines level 04 */
+  --sc-typography-alias-font-headline-4: 700 16px/24px "Inter";
+  /* headlines level 05 */
+  --sc-typography-alias-font-headline-5: 700 14px/22px "Inter";
+  /* labels that are single lined */
+  --sc-typography-alias-font-label-short: 600 16px/24px "Inter";
+  /* labels that are going over multiple lines */
+  --sc-typography-alias-font-label-long: 700 16px/26px "Inter";
+  /* single line paragraph texts */
+  --sc-typography-alias-font-body-short: 400 16px/24px "Inter";
+  /* paragraphs that are going over multiple lines */
+  --sc-typography-alias-font-body-long: 400 16px/26px "Inter";
+  /* small paragraph texts */
+  --sc-typography-alias-font-body-small: 400 14px/20px "Inter";
+  /* default for hyperlinks */
+  --sc-typography-alias-font-hyperlink-default: 400 16px/26px "Inter";
+  /* hover for hyperlinks */
+  --sc-typography-alias-font-hyperlink-hover: 400 16px/26px "Inter";
+  /* small representation of code blocks */
+  --sc-typography-alias-font-code-small: 400 14px/20px "Geist Mono";
+}

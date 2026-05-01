@@ -1,0 +1,302 @@
+/**
+ * This file was generated automatically by Supernova.io and should not be changed manually.
+ * To modify the format or content of this file, please contact your design system team. 
+ */
+
+.theme-dark {
+  --sc-color-brand-color-palette-green-50: #f7fbeb;
+  --sc-color-brand-color-palette-green-100: #dff3dc;
+  --sc-color-brand-color-palette-green-200: #b0e1aa;
+  --sc-color-brand-color-palette-green-300: #7fce7a;
+  --sc-color-brand-color-palette-green-400: #69ad65;
+  --sc-color-brand-color-palette-green-500: #51834e;
+  --sc-color-brand-color-palette-green-600: #42673f;
+  --sc-color-brand-color-palette-green-700: #365233;
+  --sc-color-brand-color-palette-green-800: #2a3e28;
+  --sc-color-brand-color-palette-green-900: #1e2b1d;
+  --sc-color-brand-color-palette-mint-50: #f6fefb;
+  --sc-color-brand-color-palette-mint-100: #c5f8ea;
+  --sc-color-brand-color-palette-mint-200: #55ebce;
+  --sc-color-brand-color-palette-mint-300: #00d4b6;
+  --sc-color-brand-color-palette-mint-400: #0ab29a;
+  --sc-color-brand-color-palette-mint-500: #188675;
+  --sc-color-brand-color-palette-mint-600: #1a6a5d;
+  --sc-color-brand-color-palette-mint-700: #19544b;
+  --sc-color-brand-color-palette-mint-800: #174039;
+  --sc-color-brand-color-palette-mint-900: #142c28;
+  --sc-color-brand-color-palette-blue-50: #f6fbfd;
+  --sc-color-brand-color-palette-blue-100: #e0f0f9;
+  --sc-color-brand-color-palette-blue-200: #b1dbef;
+  --sc-color-brand-color-palette-blue-300: #84c5e6;
+  --sc-color-brand-color-palette-blue-400: #53afdc;
+  --sc-color-brand-color-palette-blue-500: #1993d0;
+  --sc-color-brand-color-palette-blue-600: #0077b2;
+  --sc-color-brand-color-palette-blue-700: #006596;
+  --sc-color-brand-color-palette-blue-800: #005179;
+  --sc-color-brand-color-palette-blue-900: #003c5a;
+  --sc-color-brand-color-palette-violet-50: #fcfcfe;
+  --sc-color-brand-color-palette-violet-100: #ecedfa;
+  --sc-color-brand-color-palette-violet-200: #d0d2f3;
+  --sc-color-brand-color-palette-violet-300: #b6b8eb;
+  --sc-color-brand-color-palette-violet-400: #9598e0;
+  --sc-color-brand-color-palette-violet-500: #686fc8;
+  --sc-color-brand-color-palette-violet-600: #57579c;
+  --sc-color-brand-color-palette-violet-700: #49457a;
+  --sc-color-brand-color-palette-violet-800: #39345a;
+  --sc-color-brand-color-palette-violet-900: #29253c;
+  --sc-color-brand-color-palette-red-50: #fffbfb;
+  --sc-color-brand-color-palette-red-100: #ffe9e5;
+  --sc-color-brand-color-palette-red-200: #ffc7bf;
+  --sc-color-brand-color-palette-red-300: #fca69c;
+  --sc-color-brand-color-palette-red-400: #f37a73;
+  --sc-color-brand-color-palette-red-500: #ba5a56;
+  --sc-color-brand-color-palette-red-600: #934846;
+  --sc-color-brand-color-palette-red-700: #743a3a;
+  --sc-color-brand-color-palette-red-800: #572d2d;
+  --sc-color-brand-color-palette-red-900: #3b2020;
+  --sc-color-brand-color-palette-orange-50: #fef9f5;
+  --sc-color-brand-color-palette-orange-100: #fcebdc;
+  --sc-color-brand-color-palette-orange-200: #f9cca9;
+  --sc-color-brand-color-palette-orange-300: #f6ad76;
+  --sc-color-brand-color-palette-orange-400: #e39258;
+  --sc-color-brand-color-palette-orange-500: #c07b4b;
+  --sc-color-brand-color-palette-orange-600: #9d633e;
+  --sc-color-brand-color-palette-orange-700: #855435;
+  --sc-color-brand-color-palette-orange-800: #6b432b;
+  --sc-color-brand-color-palette-orange-900: #4f3120;
+  --sc-color-brand-color-palette-yellow-50: #fffcf5;
+  --sc-color-brand-color-palette-yellow-100: #fdecc3;
+  --sc-color-brand-color-palette-yellow-200: #f0d36b;
+  --sc-color-brand-color-palette-yellow-300: #d4bb5f;
+  --sc-color-brand-color-palette-yellow-400: #b19d51;
+  --sc-color-brand-color-palette-yellow-500: #84773f;
+  --sc-color-brand-color-palette-yellow-600: #685e34;
+  --sc-color-brand-color-palette-yellow-700: #534b2b;
+  --sc-color-brand-color-palette-yellow-800: #3e3922;
+  --sc-color-brand-color-palette-yellow-900: #2b2819;
+  --sc-color-brand-color-palette-neutral-50: #fafaf8;
+  --sc-color-brand-color-palette-neutral-100: #ededed;
+  --sc-color-brand-color-palette-neutral-200: #e0e0e0;
+  --sc-color-brand-color-palette-neutral-300: #d4d4d4;
+  --sc-color-brand-color-palette-neutral-400: #9e9e9e;
+  --sc-color-brand-color-palette-neutral-500: #777777;
+  --sc-color-brand-color-palette-neutral-600: #5e5e5e;
+  --sc-color-brand-color-palette-neutral-700: #4b4b4b;
+  --sc-color-brand-color-palette-neutral-800: #393939;
+  --sc-color-brand-color-palette-neutral-900: #282828;
+  --sc-color-brand-color-palette-neutral-950: #1c1c1e;
+  /* background color for state overlay of a hovered element */
+  --sc-color-mode-state-hover: #0c0a0929;
+  /* background color for state overlay of a pressed element */
+  --sc-color-mode-state-press: #0c0a0914;
+  /* background color for state overlay of a hovered element */
+  --sc-color-alias-color-state-hover: #0c0a0929;
+  /* background color for state overlay of a pressed element */
+  --sc-color-alias-color-state-press: #0c0a0914;
+  --sc-color-brand-color-role-main-primary-lightest: var(--sc-color-brand-color-palette-mint-50);
+  --sc-color-brand-color-role-main-primary-light: var(--sc-color-brand-color-palette-mint-100);
+  --sc-color-brand-color-role-main-primary-medium: var(--sc-color-brand-color-palette-mint-300);
+  --sc-color-brand-color-role-main-primary-strong: var(--sc-color-brand-color-palette-mint-500);
+  --sc-color-brand-color-role-main-primary-bold: var(--sc-color-brand-color-palette-mint-700);
+  --sc-color-brand-color-role-main-primary-dark: var(--sc-color-brand-color-palette-mint-900);
+  --sc-color-brand-color-role-main-secondary-lightest: var(--sc-color-brand-color-palette-violet-50);
+  --sc-color-brand-color-role-main-secondary-light: var(--sc-color-brand-color-palette-violet-100);
+  --sc-color-brand-color-role-main-secondary-medium: var(--sc-color-brand-color-palette-violet-300);
+  --sc-color-brand-color-role-main-secondary-strong: var(--sc-color-brand-color-palette-violet-500);
+  --sc-color-brand-color-role-main-secondary-bold: var(--sc-color-brand-color-palette-violet-700);
+  --sc-color-brand-color-role-main-secondary-dark: var(--sc-color-brand-color-palette-violet-900);
+  --sc-color-brand-color-role-intent-success-lightest: var(--sc-color-brand-color-palette-green-50);
+  --sc-color-brand-color-role-intent-success-light: var(--sc-color-brand-color-palette-green-100);
+  --sc-color-brand-color-role-intent-success-medium: var(--sc-color-brand-color-palette-green-300);
+  --sc-color-brand-color-role-intent-success-strong: var(--sc-color-brand-color-palette-green-500);
+  --sc-color-brand-color-role-intent-success-bold: var(--sc-color-brand-color-palette-green-700);
+  --sc-color-brand-color-role-intent-success-dark: var(--sc-color-brand-color-palette-green-900);
+  --sc-color-brand-color-role-intent-warning-lightest: var(--sc-color-brand-color-palette-yellow-50);
+  --sc-color-brand-color-role-intent-warning-light: var(--sc-color-brand-color-palette-yellow-100);
+  --sc-color-brand-color-role-intent-warning-medium: var(--sc-color-brand-color-palette-yellow-300);
+  --sc-color-brand-color-role-intent-warning-strong: var(--sc-color-brand-color-palette-yellow-500);
+  --sc-color-brand-color-role-intent-warning-bold: var(--sc-color-brand-color-palette-yellow-700);
+  --sc-color-brand-color-role-intent-warning-dark: var(--sc-color-brand-color-palette-yellow-900);
+  --sc-color-brand-color-role-intent-critical-lightest: var(--sc-color-brand-color-palette-red-50);
+  --sc-color-brand-color-role-intent-critical-light: var(--sc-color-brand-color-palette-red-100);
+  --sc-color-brand-color-role-intent-critical-medium: var(--sc-color-brand-color-palette-red-300);
+  --sc-color-brand-color-role-intent-critical-strong: var(--sc-color-brand-color-palette-red-400);
+  --sc-color-brand-color-role-intent-critical-bold: var(--sc-color-brand-color-palette-red-700);
+  --sc-color-brand-color-role-intent-critical-dark: var(--sc-color-brand-color-palette-red-900);
+  --sc-color-brand-color-role-intent-info-lightest: var(--sc-color-brand-color-palette-blue-50);
+  --sc-color-brand-color-role-intent-info-light: var(--sc-color-brand-color-palette-blue-100);
+  --sc-color-brand-color-role-intent-info-medium: var(--sc-color-brand-color-palette-blue-300);
+  --sc-color-brand-color-role-intent-info-strong: var(--sc-color-brand-color-palette-blue-500);
+  --sc-color-brand-color-role-intent-info-bold: var(--sc-color-brand-color-palette-blue-700);
+  --sc-color-brand-color-role-intent-info-dark: var(--sc-color-brand-color-palette-blue-900);
+  --sc-color-brand-color-role-neutral-lightest: var(--sc-color-brand-color-palette-neutral-50);
+  --sc-color-brand-color-role-neutral-lighter: var(--sc-color-brand-color-palette-neutral-100);
+  --sc-color-brand-color-role-neutral-light: var(--sc-color-brand-color-palette-neutral-200);
+  --sc-color-brand-color-role-neutral-medium: var(--sc-color-brand-color-palette-neutral-400);
+  --sc-color-brand-color-role-neutral-strong: var(--sc-color-brand-color-palette-neutral-600);
+  /* neutral color of weight 700 */
+  --sc-color-brand-color-role-neutral-bold: var(--sc-color-brand-color-palette-neutral-800);
+  /* neutral color of weight 900 */
+  --sc-color-brand-color-role-neutral-dark: var(--sc-color-brand-color-palette-neutral-900);
+  /* neutral color of weight 950 */
+  --sc-color-brand-color-role-neutral-darkest: var(--sc-color-brand-color-palette-neutral-950);
+  /* color that indicates interactions */
+  --sc-color-mode-primary-interaction: var(--sc-color-brand-color-role-main-primary-strong);
+  /* color for elements that are placed on interactive background colors */
+  --sc-color-mode-primary-on-interaction: var(--sc-color-brand-color-role-main-primary-lightest);
+  /* background color for primary brand elements */
+  --sc-color-mode-primary-brand: var(--sc-color-brand-color-role-main-primary-bold);
+  /* color for elements that are placed on primary brand background color */
+  --sc-color-mode-primary-on-brand: var(--sc-color-brand-color-role-main-primary-light);
+  /* color for elements with informational purpose of high emphasis */
+  --sc-color-mode-intent-info-high-emphasis: var(--sc-color-brand-color-role-intent-info-medium);
+  /* color for elements with informational purpose of low emphasis */
+  --sc-color-mode-intent-info-low-emphasis: var(--sc-color-brand-color-role-intent-info-light);
+  /* color for elements placed on informational purpose background */
+  --sc-color-mode-intent-on-info: var(--sc-color-brand-color-role-intent-info-dark);
+  /* color for elements with success purpose of high emphasis */
+  --sc-color-mode-intent-success-high-emphasis: var(--sc-color-brand-color-role-intent-success-medium);
+  /* color for elements with success purpose of low emphasis */
+  --sc-color-mode-intent-success-low-emphasis: var(--sc-color-brand-color-role-intent-success-light);
+  /* color for elements placed on success purpose background */
+  --sc-color-mode-intent-on-success: var(--sc-color-brand-color-role-intent-success-dark);
+  /* color for elements with warning purpose of high emphasis */
+  --sc-color-mode-intent-warning-high-emphasis: var(--sc-color-brand-color-role-intent-warning-medium);
+  /* color for elements with warning purpose of low emphasis */
+  --sc-color-mode-intent-warning-low-emphasis: var(--sc-color-brand-color-role-intent-warning-light);
+  /* color for elements placed on warning purpose background */
+  --sc-color-mode-intent-on-warning: var(--sc-color-brand-color-role-intent-warning-dark);
+  /* color for elements with critical purpose of high emphasis */
+  --sc-color-mode-intent-critical-high-emphasis: var(--sc-color-brand-color-role-intent-critical-medium);
+  /* color for elements with critical purpose of low emphasis */
+  --sc-color-mode-intent-critical-low-emphasis: var(--sc-color-brand-color-role-intent-critical-light);
+  /* color for elements placed on critical purpose background */
+  --sc-color-mode-intent-on-critical: var(--sc-color-brand-color-role-intent-critical-dark);
+  /* body background color */
+  --sc-color-mode-background-body: var(--sc-color-brand-color-role-neutral-light);
+  /* background Color for components with high emphasis */
+  --sc-color-mode-background-high-emphasis: var(--sc-color-brand-color-role-neutral-lightest);
+  /* background color for elements with a low emphasis */
+  --sc-color-mode-background-low-emphasis: var(--sc-color-brand-color-role-neutral-medium);
+  /* default text color */
+  --sc-color-mode-text-default: var(--sc-color-brand-color-role-neutral-darkest);
+  /* inverted text color */
+  --sc-color-mode-text-inverted: var(--sc-color-brand-color-role-neutral-lightest);
+  /* text color in subtle weight */
+  --sc-color-mode-text-subtle: var(--sc-color-brand-color-role-neutral-strong);
+  /* background color for disabled elements */
+  --sc-color-mode-state-disable: var(--sc-color-brand-color-role-neutral-medium);
+  /* color for elements that are placed on disabled background color */
+  --sc-color-mode-state-on-disable: var(--sc-color-brand-color-role-neutral-dark);
+  /* background color for selected elements */
+  --sc-color-mode-state-select: var(--sc-color-brand-color-role-main-primary-light);
+  /* foreground color for selected elements */
+  --sc-color-mode-state-on-select: var(--sc-color-brand-color-role-main-primary-bold);
+  /* inverted background color for selected elements */
+  --sc-color-mode-state-select-inverted: var(--sc-color-brand-color-role-main-primary-bold);
+  /* inverted color for elements on selected backgrounds */
+  --sc-color-mode-state-on-select-inverted: var(--sc-color-brand-color-role-main-primary-light);
+  /* subtle border color */
+  --sc-color-mode-border-subtle: var(--sc-color-brand-color-role-neutral-light);
+  /* medium border color */
+  --sc-color-mode-border-medium: var(--sc-color-brand-color-role-neutral-medium);
+  /* heavy border color */
+  --sc-color-mode-border-heavy: var(--sc-color-brand-color-role-neutral-strong);
+  /* color for default focus outline */
+  --sc-color-mode-border-focus-outline: var(--sc-color-brand-color-role-intent-info-strong);
+  /* background Color for components with medium emphasis */
+  --sc-color-mode-background-medium-emphasis: var(--sc-color-brand-color-role-neutral-lighter);
+  /* secondary interaction color for backgrounds */
+  --sc-color-mode-secondary-interaction: var(--sc-color-brand-color-role-main-secondary-bold);
+  /* secondary foreground color for interactions */
+  --sc-color-mode-secondary-on-interaction: var(--sc-color-brand-color-role-main-secondary-lightest);
+  /* secondary brand color for backgrounds */
+  --sc-color-mode-secondary-brand: var(--sc-color-brand-color-role-main-secondary-bold);
+  /* color for elements that are placed on secondary brand background color */
+  --sc-color-mode-secondary-on-brand: var(--sc-color-brand-color-role-main-secondary-lightest);
+  /* color for elements with success purpose of high emphasis */
+  --sc-color-alias-color-intent-success-high-emphasis: var(--sc-color-mode-intent-success-high-emphasis);
+  /* background color for success section messages */
+  --sc-color-component-section-message-success-background: var(--sc-color-alias-color-intent-success-high-emphasis);
+  /* color for elements placed on success purpose background */
+  --sc-color-alias-color-intent-on-success: var(--sc-color-mode-intent-on-success);
+  /* text color for success section messages */
+  --sc-color-component-section-message-success-text: var(--sc-color-alias-color-intent-on-success);
+  /* color for elements with warning purpose of high emphasis */
+  --sc-color-alias-color-intent-warning-high-emphasis: var(--sc-color-mode-intent-warning-high-emphasis);
+  /* background color for warning section messages */
+  --sc-color-component-section-message-warning-background: var(--sc-color-alias-color-intent-warning-high-emphasis);
+  /* color for elements placed on warning purpose background */
+  --sc-color-alias-color-intent-on-warning: var(--sc-color-mode-intent-on-warning);
+  /* text color for warning section messages */
+  --sc-color-component-section-message-warning-text: var(--sc-color-alias-color-intent-on-warning);
+  /* icon color for success section messages */
+  --sc-color-component-section-message-success-icon: var(--sc-color-alias-color-intent-on-success);
+  /* icon color for warning section messages */
+  --sc-color-component-section-message-warning-icon: var(--sc-color-alias-color-intent-on-warning);
+  /* color that indicates interactions */
+  --sc-color-alias-color-primary-interaction: var(--sc-color-mode-primary-interaction);
+  /* color for elements that are placed on interactive background colors */
+  --sc-color-alias-color-primary-on-interaction: var(--sc-color-mode-primary-on-interaction);
+  /* background color for primary brand elements */
+  --sc-color-alias-color-primary-brand: var(--sc-color-mode-primary-brand);
+  /* color for elements that are placed on brand background color */
+  --sc-color-alias-color-primary-on-brand: var(--sc-color-mode-primary-on-brand);
+  /* secondary interaction color for backgrounds */
+  --sc-color-alias-color-secondary-interaction: var(--sc-color-mode-secondary-interaction);
+  /* secondary foreground color for interactions */
+  --sc-color-alias-color-secondary-on-interaction: var(--sc-color-mode-secondary-on-interaction);
+  /* secondary brand color for backgrounds */
+  --sc-color-alias-color-secondary-brand: var(--sc-color-mode-secondary-brand);
+  /* secondary brand color for backgrounds */
+  --sc-color-alias-color-secondary-on-brand: var(--sc-color-mode-secondary-on-brand);
+  /* color for elements with informational purpose of high emphasis */
+  --sc-color-alias-color-intent-info-high-emphasis: var(--sc-color-mode-intent-info-high-emphasis);
+  /* color for elements with informational purpose of low emphasis */
+  --sc-color-alias-color-intent-info-low-emphasis: var(--sc-color-mode-intent-info-low-emphasis);
+  /* color for elements placed on informational purpose background */
+  --sc-color-alias-color-intent-on-info: var(--sc-color-mode-intent-on-info);
+  /* color for elements with success purpose of low emphasis */
+  --sc-color-alias-color-intent-success-low-emphasis: var(--sc-color-mode-intent-success-low-emphasis);
+  /* color for elements with warning purpose of low emphasis */
+  --sc-color-alias-color-intent-warning-low-emphasis: var(--sc-color-mode-intent-warning-low-emphasis);
+  /* color for elements with critical purpose of high emphasis */
+  --sc-color-alias-color-intent-critical-high-emphasis: var(--sc-color-mode-intent-critical-high-emphasis);
+  /* color for elements with critical purpose of low emphasis */
+  --sc-color-alias-color-intent-critical-low-emphasis: var(--sc-color-mode-intent-critical-low-emphasis);
+  /* color for elements placed on critical purpose background */
+  --sc-color-alias-color-intent-on-critical: var(--sc-color-mode-intent-on-critical);
+  /* body background color */
+  --sc-color-alias-color-background-body: var(--sc-color-mode-background-body);
+  /* background Color for components with high emphasis */
+  --sc-color-alias-color-background-high-emphasis: var(--sc-color-mode-background-high-emphasis);
+  --sc-color-alias-color-background-medium-emphasis: var(--sc-color-mode-background-medium-emphasis);
+  /* background color for elements with a low emphasis */
+  --sc-color-alias-color-background-low-emphasis: var(--sc-color-mode-background-low-emphasis);
+  /* default text color */
+  --sc-color-alias-color-text-default: var(--sc-color-mode-text-default);
+  /* inverted text color */
+  --sc-color-alias-color-text-inverted: var(--sc-color-mode-text-inverted);
+  /* text color in subtle weight */
+  --sc-color-alias-color-text-subtle: var(--sc-color-mode-text-subtle);
+  /* background color for disabled elements */
+  --sc-color-alias-color-state-disable: var(--sc-color-mode-state-disable);
+  /* color for elements that are placed on disabled background color */
+  --sc-color-alias-color-state-on-disable: var(--sc-color-mode-state-on-disable);
+  /* background color for selected elements */
+  --sc-color-alias-color-state-select: var(--sc-color-mode-state-select);
+  /* foreground color for selected elements */
+  --sc-color-alias-color-state-on-select: var(--sc-color-mode-state-on-select);
+  /* inverted background color for selected elements */
+  --sc-color-alias-color-state-select-inverted: var(--sc-color-mode-state-select-inverted);
+  /* inverted color for elements on selected backgrounds */
+  --sc-color-alias-color-state-on-select-inverted: var(--sc-color-mode-state-on-select-inverted);
+  /* subtle border color */
+  --sc-color-alias-color-border-subtle: var(--sc-color-mode-border-subtle);
+  /* medium border color */
+  --sc-color-alias-color-border-medium: var(--sc-color-mode-border-medium);
+  /* heavy border color */
+  --sc-color-alias-color-border-heavy: var(--sc-color-mode-border-heavy);
+  /* color for default focus outline */
+  --sc-color-alias-color-border-focus-outline: var(--sc-color-mode-border-focus-outline);
+}
