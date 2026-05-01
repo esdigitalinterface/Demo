@@ -1,0 +1,327 @@
+/**
+ * This file was generated automatically by Supernova.io and should not be changed manually.
+ * To modify the format or content of this file, please contact your design system team. 
+ */
+
+.theme-dark {
+  /* small radius for branded shapes */
+  --sc-dimension-brand-shape-sm: 4px;
+  /* medium radius for branded shapes */
+  --sc-dimension-brand-shape-md: 8px;
+  /* large radius for branded shapes */
+  --sc-dimension-brand-shape-lg: 12px;
+  /* radius of 0 */
+  --sc-dimension-brand-shape-none: 0px;
+  /* extra extra extra small font size unit */
+  --sc-dimension-brand-font-size-3xs: 12px;
+  /* extra extra small font size unit */
+  --sc-dimension-brand-font-size-2xs: 14px;
+  /* extra small font size unit */
+  --sc-dimension-brand-font-size-xs: 16px;
+  /* small font size unit */
+  --sc-dimension-brand-font-size-sm: 20px;
+  /* medium font size unit */
+  --sc-dimension-brand-font-size-md: 24px;
+  /* medium large font size unit */
+  --sc-dimension-brand-font-size-ml: 28px;
+  /* large font size unit */
+  --sc-dimension-brand-font-size-lg: 32px;
+  /* extra large font size unit */
+  --sc-dimension-brand-font-size-xl: 40px;
+  /* extra extra large font size unit */
+  --sc-dimension-brand-font-size-2xl: 80px;
+  /* extra extra extra large font size unit */
+  --sc-dimension-brand-font-size-3xl: 100px;
+  /* extra small letter spacing unit */
+  --sc-dimension-brand-font-letter-spacing-xs: -0.16px;
+  /* small letter spacing unit */
+  --sc-dimension-brand-font-letter-spacing-sm: 0px;
+  /* medium letter spacing unit */
+  --sc-dimension-brand-font-letter-spacing-md: 0.08px;
+  /* large letter spacing unit */
+  --sc-dimension-brand-font-letter-spacing-lg: 0.16px;
+  /* extra extra extra small line height unit */
+  --sc-dimension-brand-font-line-height-3xs: 20px;
+  /* extra extra small line height unit */
+  --sc-dimension-brand-font-line-height-2xs: 22px;
+  /* extra small line height unit */
+  --sc-dimension-brand-font-line-height-xs: 24px;
+  /* small line height unit */
+  --sc-dimension-brand-font-line-height-sm: 26px;
+  /* medium line height unit */
+  --sc-dimension-brand-font-line-height-md: 32px;
+  /* medium large line height unit */
+  --sc-dimension-brand-font-line-height-ml: 40px;
+  /* large line height unit */
+  --sc-dimension-brand-font-line-height-lg: 48px;
+  /* extra large line height unit */
+  --sc-dimension-brand-font-line-height-xl: 56px;
+  /* extra extra large line height unit */
+  --sc-dimension-brand-font-line-height-2xl: 92px;
+  /* extra extra extra large line height unit */
+  --sc-dimension-brand-font-line-height-3xl: 112px;
+  /* small paragraph spacing unit */
+  --sc-dimension-brand-font-paragraph-spacing-sm: 16px;
+  /* cols of grid on breakpoint */
+  --sc-dimension-grid-cols: 12px;
+  /* max-width of screensize */
+  --sc-dimension-screen-max-width: 1440px;
+  /* 1st step of global dimensions sequence */
+  --sc-dimension-scale-7xs: 1px;
+  /* 1st step of global dimensions sequence */
+  --sc-dimension-scale-6xs: 2px;
+  /* 2nd step of global dimensions sequence */
+  --sc-dimension-scale-5xs: 4px;
+  /* 3rd step of global dimensions sequence */
+  --sc-dimension-scale-4xs: 8px;
+  /* 4th step of global dimensions sequence */
+  --sc-dimension-scale-3xs: 12px;
+  /* 5th step of global dimensions sequence */
+  --sc-dimension-scale-2xs: 16px;
+  /* 6th step of global dimensions sequence */
+  --sc-dimension-scale-xs: 20px;
+  /* 7th step of global dimensions sequence */
+  --sc-dimension-scale-sm: 24px;
+  /* 8th step of global dimensions sequence */
+  --sc-dimension-scale-md: 32px;
+  /* 9th step of global dimensions sequence */
+  --sc-dimension-scale-lg: 44px;
+  /* 10th step of global dimensions sequence */
+  --sc-dimension-scale-xl: 48px;
+  /* 11th step of global dimensions sequence */
+  --sc-dimension-scale-2xl: 52px;
+  /* 12th step of global dimensions sequence */
+  --sc-dimension-scale-3xl: 60px;
+  /* 13th step of global dimensions sequence */
+  --sc-dimension-scale-4xl: 64px;
+  /* 14th step of global dimensions sequence */
+  --sc-dimension-scale-5xl: 72px;
+  /* 15th step of global dimensions sequence */
+  --sc-dimension-scale-6xl: 80px;
+  /* dimension value of none */
+  --sc-dimension-scale-none: 0px;
+  /* medium size unit */
+  --sc-dimension-size-md: var(--sc-dimension-scale-md);
+  /* medium size unit */
+  --sc-dimension-alias-size-md: var(--sc-dimension-size-md);
+  /* min height of section messages */
+  --sc-dimension-component-section-message-height-min: var(--sc-dimension-alias-size-md);
+  /* medium spacing unit */
+  --sc-dimension-space-md: var(--sc-dimension-scale-2xs);
+  /* medium spacing unit */
+  --sc-dimension-alias-space-md: var(--sc-dimension-space-md);
+  /* top and bottom inner spacing for section messages */
+  --sc-dimension-component-section-message-spacing-inner-y: var(--sc-dimension-alias-space-md);
+  /* small spacing unit */
+  --sc-dimension-space-sm: var(--sc-dimension-scale-3xs);
+  /* small spacing unit */
+  --sc-dimension-alias-space-sm: var(--sc-dimension-space-sm);
+  /* left and right inner spacing for section messages */
+  --sc-dimension-component-section-message-spacing-inner-x: var(--sc-dimension-alias-space-sm);
+  /* extra small spacing unit */
+  --sc-dimension-space-xs: var(--sc-dimension-scale-4xs);
+  /* extra small spacing unit */
+  --sc-dimension-alias-space-xs: var(--sc-dimension-space-xs);
+  /* gap for separating elements in section message */
+  --sc-dimension-component-section-message-spacing-gap: var(--sc-dimension-alias-space-xs);
+  /* medium border radius */
+  --sc-dimension-radius-md: var(--sc-dimension-brand-shape-md);
+  /* medium border radius */
+  --sc-dimension-alias-radius-md: var(--sc-dimension-radius-md);
+  /* border radius for section messages */
+  --sc-dimension-component-section-message-border-radius: var(--sc-dimension-alias-radius-md);
+  /* font size of display 01 */
+  --sc-dimension-typescale-font-size-display-1: var(--sc-dimension-brand-font-size-3xl);
+  /* font size of display 02 */
+  --sc-dimension-typescale-font-size-display-2: var(--sc-dimension-brand-font-size-2xl);
+  /* font size of headline 01 */
+  --sc-dimension-typescale-font-size-headline-1: var(--sc-dimension-brand-font-size-lg);
+  /* font size of headline 02 */
+  --sc-dimension-typescale-font-size-headline-2: var(--sc-dimension-brand-font-size-md);
+  /* font size of headline 03 */
+  --sc-dimension-typescale-font-size-headline-3: var(--sc-dimension-brand-font-size-sm);
+  /* font size of headline 04 */
+  --sc-dimension-typescale-font-size-headline-4: var(--sc-dimension-brand-font-size-xs);
+  /* font size of headline 05 */
+  --sc-dimension-typescale-font-size-headline-5: var(--sc-dimension-brand-font-size-2xs);
+  /* font size of single line labels */
+  --sc-dimension-typescale-font-size-label-short: var(--sc-dimension-brand-font-size-xs);
+  /* font size of multi line labels */
+  --sc-dimension-typescale-font-size-label-long: var(--sc-dimension-brand-font-size-xs);
+  /* font size of single line body texts */
+  --sc-dimension-typescale-font-size-body-short: var(--sc-dimension-brand-font-size-xs);
+  /* font size of multi line body texts */
+  --sc-dimension-typescale-font-size-body-long: var(--sc-dimension-brand-font-size-xs);
+  /* font size of small body texts */
+  --sc-dimension-typescale-font-size-body-small: var(--sc-dimension-brand-font-size-2xs);
+  /* font size of default hyperlinks */
+  --sc-dimension-typescale-font-size-hyperlink-default: var(--sc-dimension-brand-font-size-xs);
+  /* font size of hyperlinks in hover state */
+  --sc-dimension-typescale-font-size-hyperlink-hover: var(--sc-dimension-brand-font-size-xs);
+  /* line height for display 1 */
+  --sc-dimension-typescale-line-height-display-1: var(--sc-dimension-brand-font-line-height-3xl);
+  /* line height for display 2 */
+  --sc-dimension-typescale-line-height-display-2: var(--sc-dimension-brand-font-line-height-2xl);
+  /* line height of headline 01 */
+  --sc-dimension-typescale-line-height-headline-1: var(--sc-dimension-brand-font-line-height-ml);
+  /* line height of headline 02 */
+  --sc-dimension-typescale-line-height-headline-2: var(--sc-dimension-brand-font-line-height-ml);
+  /* line height of headline 03 */
+  --sc-dimension-typescale-line-height-headline-3: var(--sc-dimension-brand-font-line-height-sm);
+  /* line height of headline 04 */
+  --sc-dimension-typescale-line-height-headline-4: var(--sc-dimension-brand-font-line-height-xs);
+  /* line height of headline 05 */
+  --sc-dimension-typescale-line-height-headline-5: var(--sc-dimension-brand-font-line-height-2xs);
+  /* line height of single line labels */
+  --sc-dimension-typescale-line-height-label-short: var(--sc-dimension-brand-font-line-height-xs);
+  /* line height of multi line labels */
+  --sc-dimension-typescale-line-height-label-long: var(--sc-dimension-brand-font-line-height-sm);
+  /* line height of single line body texts */
+  --sc-dimension-typescale-line-height-body-short: var(--sc-dimension-brand-font-line-height-xs);
+  /* line height of multi line body texts */
+  --sc-dimension-typescale-line-height-body-long: var(--sc-dimension-brand-font-line-height-sm);
+  /* line height of small body texts */
+  --sc-dimension-typescale-line-height-body-small: var(--sc-dimension-brand-font-line-height-3xs);
+  /* line height of default hyperlinks */
+  --sc-dimension-typescale-line-height-hyperlink-default: var(--sc-dimension-brand-font-line-height-sm);
+  /* line height of hyperlinks in hover state */
+  --sc-dimension-typescale-line-height-hyperlink-hover: var(--sc-dimension-brand-font-line-height-sm);
+  /* letterspacing for display 01 */
+  --sc-dimension-typescale-letter-spacing-display-1: var(--sc-dimension-brand-font-letter-spacing-xs);
+  /* letterspacing for display 02 */
+  --sc-dimension-typescale-letter-spacing-display-2: var(--sc-dimension-brand-font-letter-spacing-xs);
+  /* letterspacing for headline 01 */
+  --sc-dimension-typescale-letter-spacing-headline-1: var(--sc-dimension-brand-font-letter-spacing-xs);
+  /* letterspacing for headline 02 */
+  --sc-dimension-typescale-letter-spacing-headline-2: var(--sc-dimension-brand-font-letter-spacing-xs);
+  /* letterspacing for headline 03 */
+  --sc-dimension-typescale-letter-spacing-headline-3: var(--sc-dimension-brand-font-letter-spacing-xs);
+  /* letterspacing for headline 04 */
+  --sc-dimension-typescale-letter-spacing-headline-4: var(--sc-dimension-brand-font-letter-spacing-xs);
+  /* letterspacing for headline 05 */
+  --sc-dimension-typescale-letter-spacing-headline-5: var(--sc-dimension-brand-font-letter-spacing-sm);
+  /* letterspacing for single line labels */
+  --sc-dimension-typescale-letter-spacing-label-short: var(--sc-dimension-brand-font-letter-spacing-md);
+  /* letterspacing for multi line labels */
+  --sc-dimension-typescale-letter-spacing-label-long: var(--sc-dimension-brand-font-letter-spacing-md);
+  /* letterspacing for single line body text */
+  --sc-dimension-typescale-letter-spacing-body-short: var(--sc-dimension-brand-font-letter-spacing-sm);
+  /* letterspacing for multi line body text */
+  --sc-dimension-typescale-letter-spacing-body-long: var(--sc-dimension-brand-font-letter-spacing-sm);
+  /* letterspacing for small body texts */
+  --sc-dimension-typescale-letter-spacing-body-small: var(--sc-dimension-brand-font-letter-spacing-md);
+  /* letterspacing for hyperlinks in default state */
+  --sc-dimension-typescale-letter-spacing-hyperlink-default: var(--sc-dimension-brand-font-letter-spacing-sm);
+  /* letterspacing for hyperlinks in hover state */
+  --sc-dimension-typescale-letter-spacing-hyperlink-hover: var(--sc-dimension-brand-font-letter-spacing-md);
+  /* size of none */
+  --sc-dimension-size-none: var(--sc-dimension-scale-none);
+  /* extra extra extra small size unit */
+  --sc-dimension-size-3xs: var(--sc-dimension-scale-3xs);
+  /* extra extra small size unit */
+  --sc-dimension-size-2xs: var(--sc-dimension-scale-2xs);
+  /* extra small size unit */
+  --sc-dimension-size-xs: var(--sc-dimension-scale-xs);
+  /* small size unit */
+  --sc-dimension-size-sm: var(--sc-dimension-scale-sm);
+  /* large size unit */
+  --sc-dimension-size-lg: var(--sc-dimension-scale-xl);
+  /* extra large size unit */
+  --sc-dimension-size-xl: var(--sc-dimension-scale-2xl);
+  /* extra extra large size unit */
+  --sc-dimension-size-2xl: var(--sc-dimension-scale-4xl);
+  /* extra extra extra large size unit */
+  --sc-dimension-size-3xl: var(--sc-dimension-scale-5xl);
+  /* extra large spacing unit */
+  --sc-dimension-space-xl: var(--sc-dimension-scale-md);
+  /* horizontal wrapper padding */
+  --sc-dimension-screen-layout-padding-left-right: var(--sc-dimension-space-xl);
+  /* margin of grid */
+  --sc-dimension-grid-margin-left-right: var(--sc-dimension-size-md);
+  /* gutter of grid */
+  --sc-dimension-grid-gutter: var(--sc-dimension-space-xs);
+  /* border radius of none */
+  --sc-dimension-radius-none: var(--sc-dimension-brand-shape-none);
+  /* small border radius */
+  --sc-dimension-radius-sm: var(--sc-dimension-brand-shape-sm);
+  /* large border radius */
+  --sc-dimension-radius-lg: var(--sc-dimension-brand-shape-lg);
+  /* line height for small code representation */
+  --sc-dimension-typescale-line-height-code-small: var(--sc-dimension-brand-font-line-height-3xs);
+  /* font size for small code representation */
+  --sc-dimension-typescale-font-size-code-small: var(--sc-dimension-brand-font-size-2xs);
+  /* letter spacing for small code representation */
+  --sc-dimension-typescale-letter-spacing-code-small: var(--sc-dimension-brand-font-letter-spacing-sm);
+  /* smallest thickness for borders */
+  --sc-dimension-border-width-xs: var(--sc-dimension-scale-7xs);
+  /* small thickness for borders */
+  --sc-dimension-border-width-sm: var(--sc-dimension-scale-6xs);
+  /* medium border thickness */
+  --sc-dimension-border-width-md: var(--sc-dimension-scale-5xs);
+  /* extra extra extra small spacing unit */
+  --sc-dimension-space-3xs: var(--sc-dimension-scale-6xs);
+  /* extra extra small spacing unit */
+  --sc-dimension-space-2xs: var(--sc-dimension-scale-5xs);
+  /* large spacing unit */
+  --sc-dimension-space-lg: var(--sc-dimension-scale-sm);
+  /* extra extra large spacing unit */
+  --sc-dimension-space-2xl: var(--sc-dimension-scale-xl);
+  /* extra extra extra large spacing unit */
+  --sc-dimension-space-3xl: var(--sc-dimension-scale-4xl);
+  /* spacing of none */
+  --sc-dimension-space-none: var(--sc-dimension-scale-none);
+  /* smallest thickness for borders */
+  --sc-dimension-alias-border-width-xs: var(--sc-dimension-border-width-xs);
+  /* small thickness for borders */
+  --sc-dimension-alias-border-width-sm: var(--sc-dimension-border-width-sm);
+  /* medium border thickness */
+  --sc-dimension-alias-border-width-md: var(--sc-dimension-border-width-md);
+  /* border radius of none */
+  --sc-dimension-alias-radius-none: var(--sc-dimension-radius-none);
+  /* small border radius */
+  --sc-dimension-alias-radius-sm: var(--sc-dimension-radius-sm);
+  /* large border radius */
+  --sc-dimension-alias-radius-lg: var(--sc-dimension-radius-lg);
+  /* extra extra extra small size unit */
+  --sc-dimension-alias-size-3xs: var(--sc-dimension-size-3xs);
+  /* extra extra small size unit */
+  --sc-dimension-alias-size-2xs: var(--sc-dimension-size-2xs);
+  /* extra small size unit */
+  --sc-dimension-alias-size-xs: var(--sc-dimension-size-xs);
+  /* small size unit */
+  --sc-dimension-alias-size-sm: var(--sc-dimension-size-sm);
+  /* large size unit */
+  --sc-dimension-alias-size-lg: var(--sc-dimension-size-lg);
+  /* extra large size unit */
+  --sc-dimension-alias-size-xl: var(--sc-dimension-size-xl);
+  /* extra extra large size unit */
+  --sc-dimension-alias-size-2xl: var(--sc-dimension-size-2xl);
+  /* extra extra extra large size unit */
+  --sc-dimension-alias-size-3xl: var(--sc-dimension-size-3xl);
+  /* size of none */
+  --sc-dimension-alias-size-none: var(--sc-dimension-size-none);
+  /* extra extra extra small spacing unit */
+  --sc-dimension-alias-space-3xs: var(--sc-dimension-space-3xs);
+  /* extra extra small spacing unit */
+  --sc-dimension-alias-space-2xs: var(--sc-dimension-space-2xs);
+  /* large spacing unit */
+  --sc-dimension-alias-space-lg: var(--sc-dimension-space-lg);
+  /* extra large spacing unit */
+  --sc-dimension-alias-space-xl: var(--sc-dimension-space-xl);
+  /* extra extra large spacing unit */
+  --sc-dimension-alias-space-2xl: var(--sc-dimension-space-2xl);
+  /* extra extra extra large spacing unit */
+  --sc-dimension-alias-space-3xl: var(--sc-dimension-space-3xl);
+  /* spacing of none */
+  --sc-dimension-alias-space-none: var(--sc-dimension-space-none);
+  /* cols of grid on breakpoint */
+  --sc-dimension-alias-grid-cols: var(--sc-dimension-grid-cols);
+  /* margin of grid */
+  --sc-dimension-alias-grid-margin-left-right: var(--sc-dimension-grid-margin-left-right);
+  /* gutter of grid */
+  --sc-dimension-alias-grid-gutter: var(--sc-dimension-grid-gutter);
+  /* max-width of screensize */
+  --sc-dimension-alias-screen-max-width: var(--sc-dimension-screen-max-width);
+  /* horizontal wrapper padding */
+  --sc-dimension-alias-screen-layout-padding-left-right: var(--sc-dimension-screen-layout-padding-left-right);
+}
